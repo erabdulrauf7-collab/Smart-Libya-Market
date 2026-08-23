@@ -1,0 +1,42 @@
+# Xcode
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace/
+Pods/
+
+# Swift Package Manager
+.build/
+Packages/
+.swiftpm/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# IDE
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Dependency
+Carthage/Build
+
+# Misc
+*.log
+.env
+.env.local
